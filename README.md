@@ -1,6 +1,15 @@
-# ML2 Labwork — Machine Learning and Data Mining II
+# Machine Learning and Data Mining II Labwork
 
 Source code for the labwork of the course **Machine Learning and Data Mining II** (USTH).
+
+## Team members
+
+| Name | Student ID |
+|---|---|
+| Nguyễn Trương Thịnh | 2410944 |
+| Nguyễn Hải Phong | 2410770 |
+
+## Labs
 
 | Lab | Topic | Folder | Status |
 |---|---|---|---|
