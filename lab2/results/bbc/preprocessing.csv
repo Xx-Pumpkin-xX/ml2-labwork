@@ -1,0 +1,8 @@
+,value
+articles (raw),2225.0
+duplicate articles removed,99.0
+articles (clean),2126.0
+words per article (median),336.0
+vocabulary before filtering,29421.0
+features after TF-IDF filtering,8856.0
+non-zero entries (%),1.4414386853181795

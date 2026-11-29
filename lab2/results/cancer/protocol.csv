@@ -1,0 +1,11 @@
+,value
+samples,569
+features,30
+preprocessing,"drop id and empty column; log1p (right-skewed, non-negative features); z-score; 30 features"
+k tested,2 to 10
+initialization,k-means++ (compared with random in 1.2)
+n_init,10
+max_iter,300
+random_state,42
+internal metrics,"SSE (inertia), silhouette, Davies-Bouldin"
+external metrics,"ARI, NMI against the label (label never used for fitting)"
