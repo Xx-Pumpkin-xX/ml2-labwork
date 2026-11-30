@@ -7,5 +7,5 @@ initialization,k-means++ (compared with random in 1.2)
 n_init,10
 max_iter,300
 random_state,42
-internal metrics,"SSE (inertia), silhouette, Davies-Bouldin"
-external metrics,"ARI, NMI against the label (label never used for fitting)"
+internal metrics,"intra-class variance (SSE), inter-class variance ratio, Davies-Bouldin, Dunn; silhouette (extra)"
+external metrics,"Accuracy, NMI, Rand, Jaccard; ARI (extra) - label never used for fitting"

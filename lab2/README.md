@@ -6,7 +6,7 @@
 | [`02_breast_cancer_kmeans.ipynb`](notebooks/02_breast_cancer_kmeans.ipynb) | Breast Cancer Wisconsin (Diagnostic) — 569 tumours, 30 features | benign / malignant |
 | [`03_bbc_subspace.ipynb`](notebooks/03_bbc_subspace.ipynb) | BBC News — 2,126 articles, 8,856 TF-IDF words | 5 topics |
 
-**Part 1** (notebooks 01, 02): protocol → initialization (random vs k-means++) → choice of k (elbow, silhouette, Davies–Bouldin) → evaluation (ARI, NMI), cluster profiles, PCA plot
+**Part 1** (notebooks 01, 02): protocol → initialization (random vs k-means++) → choice of k (elbow, Davies–Bouldin, Dunn, silhouette) → evaluation with the lecture metrics (SSE, inter-class variance, Davies–Bouldin, Dunn; Accuracy, NMI, Rand, Jaccard; + silhouette, ARI), cluster profiles, PCA plot
 **Part 2** (notebook 03): TF-IDF → SVD + 2D/3D plots → K-means on original vs SVD space → random word subspace → comparison of the 3 spaces
 
 ## Run
