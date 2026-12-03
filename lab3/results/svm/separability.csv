@@ -1,0 +1,8 @@
+dataset,pair,objects,linearly separable (LP test),"training errors, linear SVM C=1"
+Breast cancer,benign vs malignant,569,True,7
+Fetal health,normal vs suspect,1938,False,145
+Fetal health,normal vs pathological,1821,False,16
+Fetal health,suspect vs pathological,467,False,46
+Fetal health,normal vs rest,2113,False,188
+Fetal health,suspect vs rest,2113,False,192
+Fetal health,pathological vs rest,2113,False,48
