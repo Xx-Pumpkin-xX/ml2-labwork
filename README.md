@@ -34,4 +34,3 @@ Each lab folder will get its own `README.md` with the tasks, datasets and key re
 
 - Raw data is never edited in place; cleaned data is written to `data/processed/`.
 - Random seeds are fixed (`random_state=42`) so results are reproducible.
-- Reports, course slides and lab statements are not part of this repository.
