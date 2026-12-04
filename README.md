@@ -1,6 +1,6 @@
 # Machine Learning and Data Mining II Labwork
 
-Source code for the labwork of the course **Machine Learning and Data Mining II** (USTH).
+Source codes + reports for the labwork of the course **Machine Learning and Data Mining II** (USTH).
 
 ## Team members
 
