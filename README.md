@@ -13,9 +13,9 @@ Source code for the labwork of the course **Machine Learning and Data Mining II*
 
 | Lab | Topic | Folder | Status |
 |---|---|---|---|
-| 1 | Data preparation & Principal Component Analysis (PCA) | [`lab1/`](lab1/) | In progress |
-| 2 | TBA | [`lab2/`](lab2/) | Not started |
-| 3 | TBA | [`lab3/`](lab3/) | Not started |
+| 1 | Data preparation & Principal Component Analysis (PCA) | [`lab1/`](lab1/) | DONE |
+| 2 | TBA | [`lab2/`](lab2/) | DONE |
+| 3 | TBA | [`lab3/`](lab3/) | In progress |
 
 ## Repository structure
 
