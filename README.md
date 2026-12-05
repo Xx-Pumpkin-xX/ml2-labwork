@@ -1,6 +1,6 @@
 # Machine Learning and Data Mining II Labwork
 
-Source codes + reports for the labwork of the course **Machine Learning and Data Mining II** (USTH).
+Source code for the labwork of the course **Machine Learning and Data Mining II** (USTH).
 
 ## Team members
 
@@ -14,8 +14,8 @@ Source codes + reports for the labwork of the course **Machine Learning and Data
 | Lab | Topic | Folder | Status |
 |---|---|---|---|
 | 1 | Data preparation & Principal Component Analysis (PCA) | [`lab1/`](lab1/) | DONE |
-| 2 | TBA | [`lab2/`](lab2/) | DONE |
-| 3 | TBA | [`lab3/`](lab3/) | In progress |
+| 2 | Clustering: K-means, dimensionality reduction and subspaces | [`lab2/`](lab2/) | DONE |
+| 3 | Classification I: k-nearest neighbours and support vector machines | [`lab3/`](lab3/) | DONE |
 
 ## Repository structure
 
