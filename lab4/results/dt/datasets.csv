@@ -1,0 +1,14 @@
+,Breast cancer,Fetal health
+objects (raw file),569,2126
+columns (raw file),33,22
+missing cells (raw file),569,0
+columns entirely empty,1,0
+duplicate rows removed,0,13
+objects used,569,2113
+features used,30,21
+missing cells (features used),0,0
+features with <= 10 distinct values,0,4
+classes,2,3
+class counts,benign 357 / malignant 212,normal 1646 / suspect 292 / pathological 175
+class shares (%),62.7 / 37.3,77.9 / 13.8 / 8.3
+largest / smallest feature std,215170.71905908443,678686.0389898554

@@ -1,0 +1,34 @@
+|--- perimeter_worst <= 114.45
+|   |--- concave points_worst <= 0.11
+|   |   |--- area_se <= 45.17
+|   |   |   |--- texture_worst <= 33.35
+|   |   |   |   |--- class: 0
+|   |   |   |--- texture_worst >  33.35
+|   |   |   |   |--- class: 0
+|   |   |--- area_se >  45.17
+|   |   |   |--- compactness_se <= 0.01
+|   |   |   |   |--- class: 1
+|   |   |   |--- compactness_se >  0.01
+|   |   |   |   |--- class: 0
+|   |--- concave points_worst >  0.11
+|   |   |--- texture_worst <= 25.73
+|   |   |   |--- area_se <= 33.40
+|   |   |   |   |--- class: 0
+|   |   |   |--- area_se >  33.40
+|   |   |   |   |--- class: 0
+|   |   |--- texture_worst >  25.73
+|   |   |   |--- concave points_mean <= 0.05
+|   |   |   |   |--- class: 0
+|   |   |   |--- concave points_mean >  0.05
+|   |   |   |   |--- class: 1
+|--- perimeter_worst >  114.45
+|   |--- concave points_mean <= 0.05
+|   |   |--- texture_worst <= 28.97
+|   |   |   |--- concavity_worst <= 0.24
+|   |   |   |   |--- class: 0
+|   |   |   |--- concavity_worst >  0.24
+|   |   |   |   |--- class: 0
+|   |   |--- texture_worst >  28.97
+|   |   |   |--- class: 1
+|   |--- concave points_mean >  0.05
+|   |   |--- class: 1

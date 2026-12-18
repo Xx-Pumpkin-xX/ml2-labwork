@@ -1,0 +1,94 @@
+|--- mean_value_of_short_term_variability <= 0.55
+|   |--- percentage_of_time_with_abnormal_long_term_variability <= 68.50
+|   |   |--- abnormal_short_term_variability <= 59.50
+|   |   |   |--- fetal_movement <= 0.02
+|   |   |   |   |--- percentage_of_time_with_abnormal_long_term_variability <= 61.00
+|   |   |   |   |   |--- histogram_min <= 135.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- histogram_min >  135.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- percentage_of_time_with_abnormal_long_term_variability >  61.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- fetal_movement >  0.02
+|   |   |   |   |--- class: 1
+|   |   |--- abnormal_short_term_variability >  59.50
+|   |   |   |--- abnormal_short_term_variability <= 79.50
+|   |   |   |   |--- percentage_of_time_with_abnormal_long_term_variability <= 7.50
+|   |   |   |   |   |--- mean_value_of_short_term_variability <= 0.45
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- mean_value_of_short_term_variability >  0.45
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- percentage_of_time_with_abnormal_long_term_variability >  7.50
+|   |   |   |   |   |--- uterine_contractions <= 0.01
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- uterine_contractions >  0.01
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- abnormal_short_term_variability >  79.50
+|   |   |   |   |--- uterine_contractions <= 0.00
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- uterine_contractions >  0.00
+|   |   |   |   |   |--- class: 0
+|   |--- percentage_of_time_with_abnormal_long_term_variability >  68.50
+|   |   |--- uterine_contractions <= 0.00
+|   |   |   |--- class: 2
+|   |   |--- uterine_contractions >  0.00
+|   |   |   |--- mean_value_of_short_term_variability <= 0.45
+|   |   |   |   |--- class: 0
+|   |   |   |--- mean_value_of_short_term_variability >  0.45
+|   |   |   |   |--- class: 0
+|--- mean_value_of_short_term_variability >  0.55
+|   |--- histogram_mean <= 107.50
+|   |   |--- histogram_max <= 220.50
+|   |   |   |--- abnormal_short_term_variability <= 25.00
+|   |   |   |   |--- class: 1
+|   |   |   |--- abnormal_short_term_variability >  25.00
+|   |   |   |   |--- histogram_number_of_peaks <= 11.50
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- histogram_number_of_peaks >  11.50
+|   |   |   |   |   |--- mean_value_of_long_term_variability <= 7.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- mean_value_of_long_term_variability >  7.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |--- histogram_max >  220.50
+|   |   |   |--- baseline value <= 119.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- baseline value >  119.50
+|   |   |   |   |--- class: 0
+|   |--- histogram_mean >  107.50
+|   |   |--- prolongued_decelerations <= 0.00
+|   |   |   |--- baseline value <= 142.50
+|   |   |   |   |--- percentage_of_time_with_abnormal_long_term_variability <= 18.50
+|   |   |   |   |   |--- histogram_mode <= 102.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- histogram_mode >  102.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- percentage_of_time_with_abnormal_long_term_variability >  18.50
+|   |   |   |   |   |--- histogram_number_of_peaks <= 6.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- histogram_number_of_peaks >  6.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- baseline value >  142.50
+|   |   |   |   |--- accelerations <= 0.00
+|   |   |   |   |   |--- abnormal_short_term_variability <= 59.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- abnormal_short_term_variability >  59.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- accelerations >  0.00
+|   |   |   |   |   |--- histogram_width <= 25.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- histogram_width >  25.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- prolongued_decelerations >  0.00
+|   |   |   |--- mean_value_of_short_term_variability <= 1.45
+|   |   |   |   |--- histogram_width <= 97.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- histogram_width >  97.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- mean_value_of_short_term_variability >  1.45
+|   |   |   |   |--- baseline value <= 129.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- baseline value >  129.50
+|   |   |   |   |   |--- histogram_mode <= 132.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- histogram_mode >  132.50
+|   |   |   |   |   |   |--- class: 0

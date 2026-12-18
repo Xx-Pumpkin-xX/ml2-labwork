@@ -1,0 +1,3 @@
+dataset,"fit time, 1 core (s)",test accuracy (hard vote),test error (hard vote),test accuracy (soft vote),test objects where soft and hard votes differ,test objects where scikit-learn and the explicit forest differ,OOB error (soft vote)
+Breast cancer,0.18082014599997365,0.9736842105263158,0.02631578947368418,0.9736842105263158,0,1,0.03956043956043953
+Fetal health,0.2539470250000022,0.9527186761229315,0.047281323877068515,0.9527186761229315,0,7,0.06035502958579886

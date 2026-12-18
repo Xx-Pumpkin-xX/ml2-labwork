@@ -1,0 +1,21 @@
+dataset,rank,feature,importance
+Breast cancer,1,perimeter_worst,0.6610851718269442
+Breast cancer,2,concave points_worst,0.11266400794856846
+Breast cancer,3,concave points_mean,0.08506215724538684
+Breast cancer,4,texture_worst,0.07078612494592794
+Breast cancer,5,area_se,0.04861887796486396
+Breast cancer,6,compactness_se,0.017078289128287738
+Breast cancer,7,concavity_worst,0.0047053709400210406
+Breast cancer,8,compactness_mean,0.0
+Breast cancer,9,symmetry_mean,0.0
+Breast cancer,10,smoothness_mean,0.0
+Fetal health,1,mean_value_of_short_term_variability,0.3325700546658272
+Fetal health,2,histogram_mean,0.2343313648896135
+Fetal health,3,abnormal_short_term_variability,0.13752381536194322
+Fetal health,4,percentage_of_time_with_abnormal_long_term_variability,0.11481860269233495
+Fetal health,5,baseline value,0.03613475342684941
+Fetal health,6,accelerations,0.03283484176736398
+Fetal health,7,uterine_contractions,0.030282007952844907
+Fetal health,8,prolongued_decelerations,0.022687675410375165
+Fetal health,9,histogram_max,0.017401840964196242
+Fetal health,10,histogram_number_of_peaks,0.012878354651307494

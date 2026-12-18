@@ -1,0 +1,3 @@
+dataset,trees,features tried per split,distinct objects per bootstrap sample (mean %),mean tree depth,mean leaves per tree,fit time (s),test accuracy,test error,test macro-F1,OOB error,test objects with a tied vote,test objects with a unanimous vote
+Breast cancer,100,5,63.32747252747253,7.46,18.86,0.1618813100000125,0.9649122807017544,0.03508771929824561,0.9614864864864865,0.03956043956043953,1,47
+Fetal health,100,4,63.22011834319527,15.1,117.31,0.31055572499997197,0.9432624113475178,0.05673758865248224,0.8915205568352734,0.059763313609467406,0,142

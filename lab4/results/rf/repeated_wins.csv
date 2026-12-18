@@ -1,0 +1,5 @@
+dataset,compared with,RF lower error,equal,RF higher error,mean error difference (RF - DT)
+Breast cancer,"DT, fully grown",17,2,1,-0.033333333333333326
+Breast cancer,"DT, selected by CV",15,4,1,-0.020175438596491235
+Fetal health,"DT, fully grown",19,0,1,-0.02931442080378254
+Fetal health,"DT, selected by CV",20,0,0,-0.020685579196217524
